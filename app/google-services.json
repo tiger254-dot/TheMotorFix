@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797879281072",
+    "project_id": "the-motorfix",
+    "storage_bucket": "the-motorfix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797879281072:android:b89b716e742e36f85fa275",
+        "android_client_info": {
+          "package_name": "com.example.themotorfix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqg0UVi-Ib4J1o0t2TC8EniPuYmMCiQwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

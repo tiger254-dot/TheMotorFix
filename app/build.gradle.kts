@@ -1,3 +1,5 @@
+import org.gradle.kotlin.dsl.implementation
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -48,6 +50,7 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.0")
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
@@ -73,6 +76,7 @@ dependencies {
 
     // ---------- LOGGING ----------
     implementation("com.jakewharton.timber:timber:5.0.1")
+    implementation(libs.firebase.auth)
 
     // ---------- TEST ----------
     testImplementation(libs.junit)
@@ -82,4 +86,25 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+    implementation("androidx.compose.material3:material3:1.2.0")
+    implementation("androidx.compose.material3:material3:1.2.0-alpha03")
+
+    implementation("com.google.firebase:firebase-database-ktx:20.3.0")
+    implementation("com.google.firebase:firebase-auth-ktx:22.1.1")
+
+    // icon
+    implementation ("androidx.compose.material:material-icons-extended")
+
+    // Retrofit
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+// Retrofit with Gson converter
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+// OkHttp (for Multipart requests)
+    implementation("com.squareup.okhttp3:okhttp:4.1.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.11.0")
+
+    // Google Maps
+    implementation("com.google.maps.android:maps-compose:2.11.4")
+    implementation("com.google.android.gms:play-services-maps:18.1.0")
+
 }
